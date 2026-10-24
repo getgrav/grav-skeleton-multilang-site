@@ -1,5 +1,6 @@
 ---
 title: Un exemple d’article
+slug: exemple-article
 date: 20:18 23-06-2015
 headline: Rempli de contenu fictif
 taxonomy:

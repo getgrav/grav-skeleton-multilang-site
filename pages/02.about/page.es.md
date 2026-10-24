@@ -1,5 +1,6 @@
 ---
-title: Sobre Nosotros
+title: Sobre nosotros
+slug: sobre-nosotros
 class: home
 profile: true
 ---
